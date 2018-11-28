@@ -3,7 +3,6 @@ Section: utils
 Priority: optional
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
 Uploaders:
- Harshula Jayasuriya <harshula@debian.org>,
  Osamu Aoki <osamu@debian.org>,
 Build-Depends:
  debhelper (>= 11),
