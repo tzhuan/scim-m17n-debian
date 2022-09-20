@@ -1,3 +1,20 @@
+scim-m17n (0.2.3-5) unstable; urgency=medium
+
+  * Team upload.
+  
+  [ Harshula Jayasuriya ]
+  * debian/control: remove myself from the Uploaders list.
+
+  [ Boyuan Yang ]
+  * Refresh packaging:
+    + Bump debhelper compat to v13.
+    + Bump Standards-Version to 4.6.1.
+    + Mark binary package as Multi-Arch: same.
+    + Use "Rules-Requires-Root: no".
+    + Use dh13 syntax in debian/rules.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 20 Sep 2022 13:51:34 -0400
+
 scim-m17n (0.2.3-4) unstable; urgency=medium
 
   * Team upload.
