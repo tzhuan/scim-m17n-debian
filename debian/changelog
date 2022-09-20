@@ -1,3 +1,10 @@
+scim-m17n (0.2.3-6) UNRELEASED; urgency=medium
+
+  * Remove constraints unnecessary since buster (oldstable):
+    + Build-Depends: Drop versioned constraint on libscim-dev.
+
+ -- Debian Janitor <janitor@jelmer.uk>  Tue, 20 Sep 2022 19:34:29 -0000
+
 scim-m17n (0.2.3-5) unstable; urgency=medium
 
   * Team upload.
