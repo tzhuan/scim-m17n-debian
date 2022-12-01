@@ -8,7 +8,7 @@ Build-Depends:
  debhelper-compat (= 13),
  libltdl-dev,
  libm17n-dev,
- libscim-dev (>= 1.4.6),
+ libscim-dev,
  pkg-config,
 Standards-Version: 4.6.1
 Homepage: https://github.com/scim-im/scim-m17n
