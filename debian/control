@@ -6,10 +6,9 @@ Uploaders:
  Osamu Aoki <osamu@debian.org>,
 Build-Depends:
  debhelper-compat (= 13),
- libltdl-dev,
- libm17n-dev,
- libscim-dev,
- pkg-config,
+ libm17n-dev (>= 1.2.0),
+ libscim-dev (>= 1.5.0),
+ pkgconf,
 Standards-Version: 4.6.1
 Homepage: https://github.com/scim-im/scim-m17n
 Vcs-Git: https://salsa.debian.org/input-method-team/scim-m17n.git
@@ -21,7 +20,7 @@ Architecture: any
 Multi-Arch: same
 Depends:
  m17n-db,
- scim,
+ scim (>= 1.5.0),
  ${misc:Depends},
  ${shlibs:Depends},
 Description: M17N Input Method Engine for SCIM

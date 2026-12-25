@@ -1,3 +1,22 @@
+scim-m17n (1.0.0-1) UNRELEASED; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+    - Built against scim 1.5.0; installs no libtool or static archives.
+  * Build-depend on libscim-dev (>= 1.5.0) and libm17n-dev (>= 1.2.0),
+    and depend on scim (>= 1.5.0), whose module directory it installs
+    into.
+  * Drop the libltdl-dev build dependency; use pkgconf instead of
+    pkg-config.
+  * Simplify debian/rules: upstream no longer installs .la files.
+  * Add a debian/watch file for the GitHub releases, and drop its
+    lintian override.
+  * Point debian/upstream/metadata to GitHub.
+  * debian/copyright: add svn2cl.sh and svn2cl.xsl, and update the
+    download location.
+
+ -- Tz-Huan Huang <tzhuan@gmail.com>  Fri, 25 Dec 2026 22:35:13 +0900
+
 scim-m17n (0.2.3-6) unstable; urgency=medium
 
   [ Janitor ]
