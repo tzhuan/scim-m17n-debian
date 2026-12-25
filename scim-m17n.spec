@@ -1,5 +1,5 @@
 %define nam             scim-m17n
-%define ver             0.2.3
+%define ver             1.0.0
 %define rel             1
 
 # Something's not quite right with libtool....
@@ -19,8 +19,8 @@ Source0:        %{name}-%{version}.tar.gz
 
 PreReq:         /sbin/ldconfig, /bin/sh
 
-Requires:	scim >= 1.4.0
-BuildRequires:  scim-devel >= 1.4.0
+Requires:	scim >= 1.5.0
+BuildRequires:  scim-devel >= 1.5.0
 Requires:	m17n-lib >= 1.2.0
 BuildRequires:  m17n-lib-devel >= 1.2.0
 
@@ -47,7 +47,7 @@ make
 [ -n "$RPM_BUILD_ROOT" -a "$RPM_BUILD_ROOT" != / ] && rm -rf $RPM_BUILD_ROOT
 make DESTDIR=${RPM_BUILD_ROOT} install
 
-rm -f $RPM_BUILD_ROOT//usr/lib/scim-1.0/1.4.0/IMEngine/m17n.{a,la}
+rm -f $RPM_BUILD_ROOT//usr/lib/x86_64-linux-gnu/scim-1.0/1.5.0/IMEngine/m17n.{a,la}
 
 %clean
 [ -n "$RPM_BUILD_ROOT" -a "$RPM_BUILD_ROOT" != / ] && rm -rf $RPM_BUILD_ROOT
@@ -55,5 +55,5 @@ rm -f $RPM_BUILD_ROOT//usr/lib/scim-1.0/1.4.0/IMEngine/m17n.{a,la}
 %files
 %defattr(-, root, root)
 %doc AUTHORS COPYING NEWS README ChangeLog
-/usr/lib/scim-1.0/1.4.0/IMEngine/m17n.so
+/usr/lib/x86_64-linux-gnu/scim-1.0/1.5.0/IMEngine/m17n.so
 /usr/share/scim/icons/scim-m17n.png

@@ -17,7 +17,7 @@
 
 MAINTAINERCLEANFILES	= Makefile.in
 
-INCLUDES		= -I$(top_builddir) \
+AM_CPPFLAGS		= -I$(top_builddir) \
 	    		  -I$(top_srcdir) \
 			  -I$(top_srcdir)/src \
 			  -DSCIM_ICONDIR=\"@SCIM_ICONDIR@\" \
@@ -34,9 +34,15 @@ m17n_la_CFLAGS		= @SCIM_CFLAGS@ @SCIM_DEBUG_FLAGS@ @M17N_CFLAGS@
 m17n_la_CXXFLAGS	= @SCIM_CFLAGS@ @SCIM_DEBUG_FLAGS@ @M17N_CFLAGS@
 
 m17n_la_LDFLAGS		= -avoid-version \
-		     	  -rpath $(moduledir) \
 			  -module \
-			  @LIBTOOL_EXPORT_OPTIONS@ \
-			  @SCIM_LIBS@ \
-			  @M17N_LIBS@
+			  @LIBTOOL_EXPORT_OPTIONS@
 
+m17n_la_LIBADD		= @SCIM_LIBS@ @M17N_LIBS@
+
+
+# SCIM loads modules with dlopen(3); the libtool archives are not needed.
+install-data-hook:
+	rm -f $(DESTDIR)$(moduledir)/m17n.la
+
+uninstall-hook:
+	rm -f $(DESTDIR)$(moduledir)/m17n.so

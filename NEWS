@@ -1,0 +1,3 @@
+2026-12-25 Tz-Huan Huang <tzhuan@gmail.com> 1.0.0
+* requires scim 1.5.0
+* modernized build system; no libtool archives (.la) are installed
